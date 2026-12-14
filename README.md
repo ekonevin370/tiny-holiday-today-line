@@ -16,4 +16,4 @@ python3 main.py
 
 Writes the entry to `$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output/entry.txt`) and prints it.
 
-Bounty: https://make.fun/bounty/u-jefflie-name-a-tiny-holiday-for-today-78da6df6
+Bounty: [make.fun competition](https://make.fun/bounty/u-jefflie-name-a-tiny-holiday-for-today-78da6df6)
